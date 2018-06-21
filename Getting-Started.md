@@ -36,11 +36,11 @@ builder.setBaseUrl(BuildConfig.BASE_URL).
 RetrofitManager.init(builder.build());
 ```
 
-定义Service,使用@Service注解，将会自动生成一个叫Api的类，自动生成 getTestApi的方法，返回TestApi的实例。value值可以自定义方法名称，此例子生成名称为getTestApiName方法
+定义Service,使用@Service注解，将会自动生成一个叫Api的类，自动生成 getTestApi的方法，返回TestApi的实例。alias 值可以自定义方法名称，此例子生成名称为getTestApiName方法,baseUrl为单独设置此Api使用的baseUrl
 使用@POST注解请求为post请求，地址为baseUrl + "api/test",可以使用完整Url，retrofit会忽略配置中的baseUrl
 使用@Body注解参数。
 ```
-@Service(value = "TestApiName")
+@Service(alias = "TestApiName",baseUrl = "http://www.baidu.com")
 public interface TestApi {
 
     /**
