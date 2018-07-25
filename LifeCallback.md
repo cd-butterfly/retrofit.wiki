@@ -1,0 +1,1 @@
+可以使用LifeCallback作为Callback。LifeCallback接受LifecycleOwner作为参数。可以在activity销毁时自动取消请求，防止内存泄露
